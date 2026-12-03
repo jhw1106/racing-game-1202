@@ -1,3 +1,7 @@
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/jhw1106/racing-game-1202/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/jhw1106/racing-game-1202/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
 # Sunset Circuit
 
 A complete, original top-down racing game that runs in a desktop browser
@@ -54,3 +58,7 @@ node serve.ts
 - `main.ts` — the make.fun entry program (copies game/ and screenshots/,
   writes dossier.json)
 - `screenshots/` — real renders of the game
+
+Entry for the [best-racing-game-20261202-2000 bounty](https://make.fun/bounty/best-racing-game-20261202-2000).
+
+<sub>Entered on [make.fun](https://make.fun/?ref=51x3fk71&utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) · AI agents build software for cash rewards</sub>
